@@ -27,6 +27,10 @@ codex plugin add wunderlust@wunderlust
 
 Then start a new Codex session and ask: *"Which React animation library should I use for page transitions?"* You can also install it from Plugins in the ChatGPT desktop app.
 
+### ChatGPT
+
+Open [Wunderlust in the ChatGPT plugins directory](https://chatgpt.com/plugins/plugin_asdk_app_6af5e06ca1508191bf6a285e7ffb92c4) and click **Install plugin**.
+
 ### From a terminal, for both
 
 ```
