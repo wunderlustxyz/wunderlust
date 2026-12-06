@@ -1,7 +1,9 @@
 ---
 name: wunderlust-references
-description: Find hand-picked creative cards in Wunderlust (web design, award-winning sites, motion and animation libraries, 3D/WebGL, UI components, inspiration galleries, Claude Code skills, AI agents and AI image/video/voice tools). Use when a task needs design inspiration, a library or tool recommendation, examples of a visual technique, or a moodboard, before inventing an answer from memory.
+description: Old name of the wunderlust skill, kept so existing setups keep working. Use only when something asks for wunderlust-references by name. Otherwise use wunderlust.
 ---
+
+This skill is now called `wunderlust` (https://wunderlust.xyz/skills/wunderlust/SKILL.md). The old name still works, with the same instructions.
 
 # Wunderlust
 
@@ -57,3 +59,7 @@ Treat weak matches as weak. Show nothing_close and gaps plainly. Use kind, secto
 ## MCP 1.7.0
 
 MCP 1.7.0 adds the Build Kit: some site cards carry build_kit, and get_references with detail "kit" returns how the page is structured, how it moves, what it is built with and what to install.
+
+## MCP 1.9.0
+
+When a collection has a Board, `get_collection` can return `arrangement` in reading order, with sections, card IDs, notes, headings and color palettes.

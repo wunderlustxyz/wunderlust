@@ -5,7 +5,7 @@ Hand-picked creative cards for your AI agent: award-winning sites, motion and an
 This plugin adds two things to Claude Code and Codex:
 
 - **The Wunderlust connector** (`https://wunderlust.xyz/api/mcp`): search the stash, read a card, find similar ones, get a random selection, show chosen cards in the chat, list the categories and patterns, and read a shared collection or public profile. Public reads need no account or key.
-- **The `wunderlust-references` skill**: tells your agent when to look in Wunderlust and how to present what it finds.
+- **The `wunderlust` skill**: tells your agent when to look in Wunderlust and how to present what it finds. Its old name, `wunderlust-references`, still works.
 
 ## Install
 
