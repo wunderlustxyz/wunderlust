@@ -1,6 +1,6 @@
 {
   "name": "wunderlust",
-  "version": "1.8.0",
+  "version": "1.8.2",
   "description": "Hand-picked design inspiration for your AI agent. Free MCP server and skill.",
   "mcpServers": {
     "wunderlust": { "httpUrl": "https://wunderlust.xyz/api/mcp" }
